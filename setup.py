@@ -15,8 +15,8 @@ def get_requirements(file_path:str)->List[str]:
 setup(
     name="AirbnbPricePrediction",
     version="0.0.1",
-    author="Hema_Kalyan",
-    author_email="kalyanmurapaka274@gmail.com",
+    author="irfizzdev",
+    author_email="irfan.izzat.azman.88@gmail.com",
     install_requires=get_requirements("requirements.txt"),
     packages=find_packages()
 )
